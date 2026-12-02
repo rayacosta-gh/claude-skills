@@ -1,16 +1,13 @@
 # claude-skills
 
-Personal Claude Code skills, kept in a real repo for version history instead of relying on Dropbox alone.
+Personal Claude Code skills used to live here. They now live in the
+`claude-code` module of the private `mac-settings` repo
+(`claude-code/skills/`), which links each one into `~/.claude/skills/`
+when the module is installed.
 
-## Usage
+## Retired skills
 
-Each skill lives in its own directory with a `SKILL.md`. To use one, symlink it into `~/.claude/skills/`:
-
-```
-git clone https://github.com/rayacosta-gh/claude-skills.git
-ln -s "$(pwd)/claude-skills/<skill-name>" ~/.claude/skills/<skill-name>
-```
-
-## Skills
-
-- **git-workflow** — branch → PR → squash-merge workflow, plus fixes for the GH007 noreply-email push rejection and stale local remote-tracking branches after a merge.
+- **git-workflow**: replaced by `git-flow` in `mac-settings`. Its fixes for
+  the GH007 noreply-email push rejection and stale remote-tracking branches
+  moved into `git-flow`'s Troubleshooting section. The old version is in this
+  repo's git history.
